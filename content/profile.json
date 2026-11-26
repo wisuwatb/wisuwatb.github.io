@@ -1,0 +1,19 @@
+{
+  "name": "Wisuwat Bhundhoombhoad",
+  "nickname": "Meen",
+  "headline": "Turning data into growth.",
+  "role": "Data Analytics & Marketing",
+  "intro": "Data-driven marketing and analytics professional with 7+ years of experience turning consumer, sales, and audience data into growth strategies.",
+  "about": "At Turfmapp (Thailand), I helped drive international brand reach to 1.2B and increase conversion rates by 30% through audience insights, campaign reporting, and data-led marketing. I have experience in market research across Southeast Asia and end-to-end content performance for Japanese football clubs, backed by an M.S. in Data Analytics Engineering and advanced Excel, Power BI, SQL, and Tableau skills.",
+  "photo": "assets/uploads/profile.jpg",
+  "resume": "assets/uploads/Resume_Wisuwat.pdf",
+  "email": "wisuwat01@gmail.com",
+  "phone": "082-631-1616",
+  "location": "Thailand",
+  "stats": [
+    { "value": "1.2B+", "label": "International brand reach" },
+    { "value": "30%", "label": "Increase in conversion rates" },
+    { "value": "70%+", "label": "Less network downtime" },
+    { "value": "4.00", "label": "M.S. GPA, Data Analytics" }
+  ]
+}

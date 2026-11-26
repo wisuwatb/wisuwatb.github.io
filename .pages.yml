@@ -1,0 +1,123 @@
+media:
+  input: assets/uploads
+  output: assets/uploads
+
+content:
+  - name: profile
+    label: Profile & Contact
+    type: file
+    path: content/profile.json
+    format: json
+    fields:
+      - { name: name, label: Full name, type: string }
+      - { name: nickname, label: Nickname (menu logo), type: string }
+      - { name: headline, label: Big headline, type: string }
+      - { name: role, label: Target role, type: string }
+      - { name: intro, label: Short introduction, type: text }
+      - { name: about, label: About me, type: text }
+      - { name: photo, label: Profile photo, type: image }
+      - { name: resume, label: Resume file (PDF), type: file, options: { extensions: [pdf] } }
+      - { name: email, label: E-mail, type: string }
+      - { name: phone, label: Phone, type: string }
+      - { name: location, label: Location, type: string }
+      - name: stats
+        label: Highlight numbers
+        type: object
+        list: true
+        fields:
+          - { name: value, label: Number, type: string }
+          - { name: label, label: Description, type: string }
+
+  - name: projects
+    label: Portfolio & Blog
+    type: file
+    path: content/projects.json
+    format: json
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: slug, label: "Link name (a-z, 0-9 and - only, must be unique)", type: string }
+          - { name: category, label: Category, type: string }
+          - { name: summary, label: Short summary, type: text }
+          - { name: result, label: Key result, type: string }
+          - { name: cover, label: Cover image (optional), type: image }
+          - { name: published, label: Show on website, type: boolean }
+          - { name: body, label: "Article (## heading, - list, **bold**)", type: text }
+          - name: metrics
+            label: Highlight numbers
+            type: object
+            list: true
+            fields:
+              - { name: value, label: Number, type: string }
+              - { name: label, label: Description, type: string }
+          - { name: headerBackground, label: Dark photo behind the title (optional), type: image }
+          - name: sectionBackgrounds
+            label: Dark photos behind article sections (optional)
+            type: object
+            list: true
+            fields:
+              - { name: section, label: "Heading text (exactly as written after ##)", type: string }
+              - { name: image, label: Image, type: image }
+              - { name: focus, label: "Photo focus: across and down, e.g. 50% 30%", type: string }
+          - { name: headerFocus, label: "Title photo focus: across and down, e.g. 50% 30%", type: string }
+          - { name: metricsFocus, label: "Numbers photo focus: across and down, e.g. 50% 30%", type: string }
+          - { name: metricsBackground, label: Dark photo behind the highlight numbers (optional), type: image }
+          - name: photos
+            label: Match photos
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Image, type: image }
+              - { name: caption, label: Caption, type: string }
+          - { name: photoCredit, label: Photo credit, type: string }
+          - name: gallery
+            label: Ad creatives (images)
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Image, type: image }
+              - { name: caption, label: Caption, type: string }
+
+  - name: resume
+    label: Resume page
+    type: file
+    path: content/resume.json
+    format: json
+    fields:
+      - name: experience
+        label: Experience
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Job title, type: string }
+          - { name: company, label: Company, type: string }
+          - { name: period, label: Period, type: string }
+          - { name: points, label: Achievements, type: string, list: true }
+      - name: education
+        label: Education
+        type: object
+        list: true
+        fields:
+          - { name: degree, label: Degree, type: string }
+          - { name: school, label: School, type: string }
+          - { name: place, label: Place, type: string }
+          - { name: period, label: Period, type: string }
+          - { name: gpa, label: GPA, type: string }
+      - name: skills
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - { name: group, label: Group name, type: string }
+          - { name: items, label: Skills, type: string, list: true }
+      - name: languages
+        label: Languages
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Language, type: string }
+          - { name: level, label: Level, type: string }

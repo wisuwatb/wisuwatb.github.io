@@ -1,0 +1,46 @@
+{
+  "experience": [
+    {
+      "company": "Turfmapp (Thailand) Co., Ltd.",
+      "title": "Digital Marketing & Audience Growth Manager",
+      "period": "2021 – Present",
+      "points": [
+        "Analyzed consumer behavior and audience trends to continuously improve digital channel performance, collaborating with cross-functional teams to drive international brand growth past 1.2 billion reach.",
+        "Produced and presented performance and campaign reports to clients, translating complex sales and engagement metrics into actionable insights to forecast demand and optimize market strategy.",
+        "Executed data-driven marketing and engagement campaigns based on market analytics, accelerating user acquisition and driving a 30% increase in conversion rates for sports ticket sales and official events.",
+        "Owned the end-to-end content lifecycle, from concept to production and analytics, for Japanese football club channels, scaling brand growth across international markets including Thailand and Indonesia."
+      ]
+    },
+    {
+      "company": "Groundwork 10 (Thailand) Co., Ltd.",
+      "title": "Analytics",
+      "period": "2021 – Present",
+      "points": [
+        "Designed and executed brand awareness and market reports over 4 consecutive years, formulating data-driven strategies that boosted retail brand recognition for Japanese clients by over 30%.",
+        "Conducted and visualized extensive market research across Southeast Asia, delivering consumer behavior insights to define regional market positioning, product trends, and partnership opportunities."
+      ]
+    },
+    {
+      "company": "United Information Highway Co., Ltd.",
+      "title": "Business Innovation",
+      "period": "2014 – 2018",
+      "points": [
+        "System Optimization: Developed and implemented a proactive system that reduced network connection downtime by over 70%, significantly enhancing service reliability.",
+        "Knowledge Management: Authored technical documentation and training manuals, and trained installation technicians to ensure standardized operation quality."
+      ]
+    }
+  ],
+  "education": [
+    { "school": "George Mason University", "degree": "M.S. in Data Analytics Engineering", "place": "Virginia, USA", "period": "2019 – 2021", "gpa": "4.00" },
+    { "school": "Kasetsart University", "degree": "B.Eng. in Electrical Engineering", "place": "Bangkok, Thailand", "period": "2010 – 2014", "gpa": "3.23" }
+  ],
+  "skills": [
+    { "group": "Core Competencies", "items": ["Data Analytics", "Market Research", "Consumer Behavior Analysis", "Sales Forecasting", "Demand Planning", "Performance Tracking"] },
+    { "group": "Data Analytics Tools", "items": ["Excel (Pivot Table, Power Query, Formulas)", "Power BI", "SQL", "Tableau"] },
+    { "group": "AI & Creative Tools", "items": ["ChatGPT", "Gemini", "Claude AI", "Inventory / Order Management Workflows"] }
+  ],
+  "languages": [
+    { "name": "Thai", "level": "Native proficiency" },
+    { "name": "English", "level": "Basic working proficiency" }
+  ]
+}

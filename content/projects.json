@@ -1,0 +1,240 @@
+{
+  "projects": [
+    {
+      "slug": "jleague-world-challenge-2024",
+      "title": "J.League World Challenge & International Series 2024",
+      "category": "Marketing",
+      "summary": "I planned, ran and optimized international ads to promote tickets for J.League matches in Japan.",
+      "result": "10.8M reach",
+      "cover": "assets/uploads/jwc-cover.jpg",
+      "published": true,
+      "metrics": [
+        {
+          "value": "10.8M",
+          "label": "Total reach"
+        },
+        {
+          "value": "216K",
+          "label": "Link clicks"
+        },
+        {
+          "value": "533%",
+          "label": "Reach vs KPI"
+        },
+        {
+          "value": "433%",
+          "label": "Link clicks vs KPI"
+        },
+        {
+          "value": "2.3%",
+          "label": "Click-through rate"
+        },
+        {
+          "value": "20%",
+          "label": "Landing page views to Buy Tickets clicks"
+        }
+      ],
+      "body": "## Background\nSocial media ad campaigns for the J.League World Challenge and J.League International Series 2024 (4 matches in Japan), aimed at international ticket promotion. Run by Turfmapp (Thailand), 29 June – 3 August 2024.\n\n- Platforms: Facebook, Instagram, Twitter, YouTube, website, and a media agency for China\n- Markets: Japan, South Korea, Hong Kong, Saudi Arabia, Indonesia, Thailand, Vietnam, China\n- Languages: EN, ES, ID, KO, TH, VI, ZH\n\n## My role\nFrom strategy to client reporting, I drove 7 key areas of this campaign, working in a team of 6–7 people with graphic designers and video editors.\n\n- **Strategy** Planned the campaign and the budget\n- **Audience research** Used AI research to find audiences and their interests\n- **Content** Created content ideas and produced some of the pieces\n- **Localization** Adapted ads into local languages\n- **Paid ads** Set up and ran campaigns with Meta Ads Manager and Google Ads\n- **Optimization** Monitored results and adjusted campaigns to perform better\n- **Reporting** Analyzed performance and presented ways to improve it\n\n## The challenge\n- **Goal:** drive ticket sales for the matches\n- **Limits:** a very short timeline and no direct view of ticket sales in the ad platforms, so the focus was on bringing people to the ticket website\n- **Hardest part:** with little time to run the campaign, I had to choose the right targets and matching placements to keep cost per click as low as possible\n\n## Key decisions\n- **Switched to a Leads campaign.** I proposed this to bring as many people as possible to the ticket page. After the new landing page launched on 18 July, 20% of landing page views became \"Buy Tickets\" clicks\n- **Used a Tottenham player video.** I proposed it because video had a lower cost per click, and the exclusive Spurs footage made fans more interested\n- **Stopped weak audiences.** I cut audiences that were expensive and not effective, and moved budget to the better ones. Cost per click in Japan fell by 52% between the second and fourth waves\n- **Made ads in local languages.** Ads in the audience's own language caught more attention and left a better impression\n\n## Results against KPIs\n- Reach: **10.8M** (533% of KPI)\n- Link clicks: **216K** (433% of KPI)\n- Link click-through rate: **2.3%**\n\n![Daily reach and conversion rate, 29 June to 3 August](assets/uploads/jwc-chart-daily.jpg)\n\n## Landing page performance (18–27 July)\n- 9,981 landing page views\n- 2,056 \"Buy Tickets\" clicks (**20%** of views)\n\n## Markets\nIndonesia delivered the largest share of reach (39%), followed by Japan and Saudi Arabia (15%). Japan led landing page views and \"Buy Tickets\" clicks.\n\n![Share of reach by market](assets/uploads/jwc-chart-market.jpg)\n\n## Performance by match\n- Vissel Kobe v Tottenham Hotspur: 1.9M reach, 38K clicks\n- Urawa Reds v Newcastle United: 4.1M reach, 91K clicks\n- Yokohama F. Marinos v Newcastle United: 5.1M reach, 87K clicks\n- Kyoto Sanga v VfB Stuttgart: 13K reach, 104 clicks\n\n## Deep dive: Meta Ads for Kobe v Tottenham\nAnalysis of 51 active ad sets, 29 June – 27 July.\n\n- **Cheap clicks were not always quality traffic.** SEA and India delivered 68% of clicks, but from 18 July only 19 in 100 clicks became landing page views, compared with 48 in Japan\n- **Video beat static images in Japan:** 26% lower cost per click, CTR 1.55% vs 1.03%\n- **Testing and cutting weak audiences** lowered cost per click in Japan by 52% between the second and fourth waves\n- **Late reach-only ads returned few clicks:** 528,833 impressions, 42 clicks\n\n## Outcome\n- The result I am most proud of is growing landing page views, bringing more fans to the ticket page with good value for the budget\n- The client was impressed that some of the matches filled the stadium, and continued with further campaigns\n\n## Next time\n- Run more video ads\n- Use more short-form content\n- Make audience targeting more effective\n- Try more creative ideas, such as promotions with the ticket seller, with access to sales data",
+      "gallery": [
+        {
+          "image": "assets/uploads/jwc-ad-kobe-video.jpg",
+          "caption": "Kobe v Tottenham: player invitation video"
+        },
+        {
+          "image": "assets/uploads/jwc-ad-kobe-localized-id.jpg",
+          "caption": "Kobe v Tottenham: localized video"
+        },
+        {
+          "image": "assets/uploads/jwc-ad-urawa-zh.jpg",
+          "caption": "Urawa v Newcastle: Chinese"
+        },
+        {
+          "image": "assets/uploads/jwc-ad-urawa-th.jpg",
+          "caption": "Urawa v Newcastle: Thai"
+        },
+        {
+          "image": "assets/uploads/jwc-ad-marinos.jpg",
+          "caption": "Marinos v Newcastle: English"
+        },
+        {
+          "image": "assets/uploads/jwc-ad-marinos-id.jpg",
+          "caption": "Marinos v Newcastle: Indonesian"
+        },
+        {
+          "image": "assets/uploads/jwc-ad-kyoto.jpg",
+          "caption": "Kyoto v Stuttgart"
+        }
+      ],
+      "photos": [
+        {
+          "image": "assets/uploads/jwc-photo-01.jpg",
+          "caption": "Vissel Kobe v Tottenham Hotspur: match trophy"
+        },
+        {
+          "image": "assets/uploads/jwc-photo-06.jpg",
+          "caption": "Vissel Kobe v Tottenham Hotspur: ball in play"
+        },
+        {
+          "image": "assets/uploads/jwc-photo-02.jpg",
+          "caption": "Vissel Kobe v Tottenham Hotspur: Tottenham player"
+        },
+        {
+          "image": "assets/uploads/jwc-photo-05.jpg",
+          "caption": "Vissel Kobe v Tottenham Hotspur: defensive wall"
+        },
+        {
+          "image": "assets/uploads/jwc-photo-07.jpg",
+          "caption": "Vissel Kobe v Tottenham Hotspur: Kobe players"
+        },
+        {
+          "image": "assets/uploads/jwc-photo-10.jpg",
+          "caption": "Kyoto Sanga v VfB Stuttgart: team photo"
+        },
+        {
+          "image": "assets/uploads/jwc-photo-08.jpg",
+          "caption": "Kyoto Sanga v VfB Stuttgart: both squads and officials"
+        },
+        {
+          "image": "assets/uploads/jwc-photo-09.jpg",
+          "caption": "Kyoto Sanga v VfB Stuttgart: Kyoto celebration"
+        },
+        {
+          "image": "assets/uploads/jwc-photo-03.jpg",
+          "caption": "Kyoto Sanga v VfB Stuttgart: off-the-ball battle"
+        },
+        {
+          "image": "assets/uploads/jwc-photo-04.jpg",
+          "caption": "Kyoto Sanga v VfB Stuttgart: one on one"
+        },
+        {
+          "image": "assets/uploads/jwc-photo-11.jpg",
+          "caption": "Kyoto Sanga v VfB Stuttgart: Stuttgart in action"
+        }
+      ],
+      "photoCredit": "Photos © J.LEAGUE",
+      "metricsBackground": "assets/uploads/jwc-photo-05.jpg",
+      "headerBackground": "assets/uploads/jwc-photo-07.jpg",
+      "sectionBackgrounds": [
+        {
+          "section": "Key decisions",
+          "image": "assets/uploads/jwc-photo-06.jpg",
+          "focus": "62% 40%"
+        },
+        {
+          "section": "Performance by match",
+          "image": "assets/uploads/jwc-photo-10.jpg",
+          "focus": "50% 50%"
+        },
+        {
+          "section": "Deep dive: Meta Ads for Kobe v Tottenham",
+          "image": "assets/uploads/jwc-photo-02.jpg",
+          "focus": "50% 27%"
+        },
+        {
+          "section": "Next time",
+          "image": "assets/uploads/jwc-bg-11.jpg",
+          "focus": "31% 17%"
+        },
+        {
+          "section": "Outcome",
+          "image": "assets/uploads/jwc-bg-08.jpg",
+          "focus": "50% 47%"
+        }
+      ],
+      "headerFocus": "50% 46%",
+      "metricsFocus": "50% 56%"
+    },
+    {
+      "slug": "sponsorship-brand-survey",
+      "title": "Brand Awareness Survey for a Football Sponsorship",
+      "category": "Data Analytics",
+      "summary": "I led survey design, fieldwork, analysis and reporting to measure how a football sponsorship in Thailand affected brand awareness, 2022–2026.",
+      "result": "21% → 60% recognition",
+      "cover": "",
+      "published": true,
+      "metrics": [
+        {
+          "value": "21→60%",
+          "label": "Brand recognition, baseline to 2026"
+        },
+        {
+          "value": "10→43%",
+          "label": "Brand recall, baseline to 2026"
+        },
+        {
+          "value": "71→17%",
+          "label": "Unaware of the brand"
+        },
+        {
+          "value": "900",
+          "label": "Respondents in the latest wave"
+        },
+        {
+          "value": "66%",
+          "label": "Better impression from the sponsorship"
+        },
+        {
+          "value": "56%",
+          "label": "Said it helped them understand the business"
+        }
+      ],
+      "body": "## Background\nA Japanese industrial company sponsored a football club in Thailand and wanted to know whether the sponsorship helped more people recognize and understand its brand. I led a tracking survey with six waves from 2022 to 2026, including a baseline before the sponsorship.\n\n## My role\nI was the main person responsible for this project, from survey design to the final report, with 1–2 people involved.\n\n- **Survey design** Designed the survey structure and built it in Typeform\n- **Sampling** Set the demographic proportions and selected the target groups\n- **Fieldwork** Distributed surveys, interviewed some groups myself and coordinated an outsourced team for large-scale collection\n- **Quality control** Checked the quality of the collected data\n- **Analysis and visualization** Analyzed the data with Google Sheets and Tableau\n- **Reporting** Produced the report and recommendations\n\n## The challenge\nThe hardest part was **controlling data quality** and **keeping the demographic mix balanced** from one survey wave to the next.\n\n- Set age and area requirements for the responses used in the summary\n- Asked several check questions to confirm that respondents really knew the brand\n- Set demographic proportions for the sample\n\n## Research design\n- **Online survey:** 700 respondents in the latest wave\n- **Offline survey:** 200 respondents in the latest wave\n- **Qualitative research:** focus group and individual interviews\n- **Segments:** football viewers, non-viewers, club-aware respondents and product owners\n- **Latest wave:** at the client's request, moved closer to the general population by reducing the share of football fans and aligning gender and age groups with Bangkok's population\n\n## How the metrics are defined\n- **Recognition:** respondents recognize the logo, with or without knowing the products\n- **Recall:** respondents recognize the logo and also know the products\n\n## Awareness results\n![Recognition rose from 21% to a peak of 67% and was 60% in 2026. Recall rose from 10% to a peak of 48% and was 43% in 2026](assets/uploads/survey-awareness-trend.svg)\n\n- Recognition: **21% to 60%** (+39 points from the baseline)\n- Recall: **10% to 43%** (+33 points)\n- Unaware of the brand: **71% to 17%**\n\n## Reading the latest wave\nRecognition went from 67% to 60% and recall from 48% to 43% between 2025 and 2026. The client wanted the sample to match Bangkok's population as closely as possible, so the demographic mix was changed, and this affected the results. The 2026 figures are therefore not a like-for-like comparison with earlier waves.\n\n## Sponsorship impact (2026)\n- **66%** said the sponsorship improved their impression of the company\n- **56%** said it was helpful or somewhat helpful for understanding the company's business\n- Brand recognition was 61% among football viewers and 58% among non-viewers\n\n## Recommendations\n- Reach people beyond football with content that fits their daily habits\n- Connect the brand more clearly with what the company makes\n- Keep brand messages consistent across campaigns\n\n## Outcome\n- The client used the recommendations to improve its marketing plans and add more campaigns\n- Brand recognition and recall rose in every wave from the 2022 baseline to 2025\n\nClient and club names are withheld for confidentiality.",
+      "headerBackground": "assets/uploads/graph-header.svg",
+      "headerFocus": "50% 50%",
+      "metricsBackground": "assets/uploads/graph-numbers.svg",
+      "metricsFocus": "50% 50%",
+      "sectionBackgrounds": [
+        {
+          "section": "The challenge",
+          "image": "assets/uploads/graph-challenge.svg",
+          "focus": "50% 50%"
+        },
+        {
+          "section": "Research design",
+          "image": "assets/uploads/graph-design.svg",
+          "focus": "50% 50%"
+        },
+        {
+          "section": "Sponsorship impact (2026)",
+          "image": "assets/uploads/graph-impact.svg",
+          "focus": "50% 50%"
+        },
+        {
+          "section": "Outcome",
+          "image": "assets/uploads/graph-outcome.svg",
+          "focus": "50% 50%"
+        }
+      ]
+    },
+    {
+      "slug": "football-club-growth",
+      "title": "Growing Japanese Football Clubs Abroad",
+      "category": "Marketing",
+      "summary": "End-to-end content and analytics for Japanese football club channels in international markets.",
+      "result": "1.2B+ reach",
+      "cover": "",
+      "published": true,
+      "body": "## Overview\nAt Turfmapp (Thailand), I owned the content lifecycle for Japanese football club channels, from concept to production and analytics.\n\n## What I did\n- Analyzed consumer behavior and audience trends to improve digital channel performance\n- Worked with cross-functional teams on international brand growth\n- Scaled the brand across markets including Thailand and Indonesia\n\n## Result\nInternational brand growth passed **1.2 billion reach**."
+    },
+    {
+      "slug": "conversion-campaigns",
+      "title": "Data-Driven Ticket & Event Campaigns",
+      "category": "Marketing",
+      "summary": "Marketing and engagement campaigns built on market analytics.",
+      "result": "+30% conversion",
+      "cover": "",
+      "published": true,
+      "body": "## Overview\nCampaigns for sports ticket sales and official events, planned from market analytics.\n\n## What I did\n- Executed data-driven marketing and engagement campaigns\n- Reported sales and engagement metrics to clients\n- Turned the findings into demand forecasts and strategy improvements\n\n## Result\nConversion rates increased by **30%**, with faster user acquisition."
+    },
+    {
+      "slug": "sea-market-research",
+      "title": "Southeast Asia Market Research",
+      "category": "Data Analytics",
+      "summary": "Brand awareness reports and regional consumer insights for Japanese retail clients.",
+      "result": "30%+ brand recognition",
+      "cover": "",
+      "published": true,
+      "body": "## Overview\nAt Groundwork 10 (Thailand), I produced brand awareness and market reports over 4 consecutive years.\n\n## What I did\n- Researched and visualized consumer behavior across Southeast Asia\n- Defined regional positioning, product trends, and partnership opportunities\n- Formulated data-driven strategies for Japanese clients\n\n## Result\nRetail brand recognition increased by **over 30%**."
+    }
+  ]
+}

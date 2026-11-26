@@ -9,11 +9,23 @@
   "resume": "assets/uploads/Resume_Wisuwat.pdf",
   "email": "wisuwat01@gmail.com",
   "phone": "082-631-1616",
-  "location": "Thailand",
+  "location": "Bangkok, Thailand",
   "stats": [
-    { "value": "1.2B+", "label": "International brand reach" },
-    { "value": "30%", "label": "Increase in conversion rates" },
-    { "value": "70%+", "label": "Less network downtime" },
-    { "value": "4.00", "label": "M.S. GPA, Data Analytics" }
+    {
+      "value": "1.2B+",
+      "label": "International brand reach"
+    },
+    {
+      "value": "30%",
+      "label": "Increase in conversion rates"
+    },
+    {
+      "value": "70%+",
+      "label": "Less network downtime"
+    },
+    {
+      "value": "4.00",
+      "label": "M.S. GPA, Data Analytics"
+    }
   ]
 }

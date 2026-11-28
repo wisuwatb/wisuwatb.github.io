@@ -20,19 +20,72 @@
     return res.json();
   };
 
+  // A small picture beside each number, chosen from the words in its label. The first match wins.
+  const shapes = {
+    target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+    ticket: '<path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v2m0 3v2m0 3v2"/>',
+    click: '<path d="M10 10l10 4-4.500 1.500L14 20z"/><path d="M10 3v3M3 10h3M5 5l2 2M15 5l-2 2M5 15l2-2"/>',
+    follower: '<circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/>',
+    star: '<path d="M12 3l2.700 5.600 6.100.900-4.400 4.300 1 6.100-5.400-2.900-5.400 2.900 1-6.100-4.400-4.300 6.100-.900z"/>',
+    video: '<rect x="2" y="6" width="14" height="12" rx="2.500"/><path d="M16 10.500L22 7v10l-6-3.500"/>',
+    eye: '<path d="M2 12s3.600-7 10-7 10 7 10 7-3.600 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    heart: '<path d="M12 20.500S3 15.200 3 8.900A4.700 4.700 0 0 1 12 6.600a4.700 4.700 0 0 1 9 2.300c0 6.300-9 11.600-9 11.600z"/>',
+    people: '<circle cx="9" cy="8" r="3.500"/><path d="M2.500 20a6.500 6.500 0 0 1 13 0M16 4.800a3.500 3.500 0 0 1 0 6.400M17.500 14.200A6.500 6.500 0 0 1 21.500 20"/>',
+    reach: '<circle cx="12" cy="12" r="2"/><path d="M7.800 16.200a6 6 0 0 1 0-8.400M16.200 7.800a6 6 0 0 1 0 8.400M4.900 19.100a10 10 0 0 1 0-14.200M19.100 4.900a10 10 0 0 1 0 14.200"/>',
+    post: '<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.500" cy="8.500" r="1.500"/><path d="M21 15l-5-5L5 21"/>',
+    event: '<rect x="3" y="5" width="18" height="16" rx="2.500"/><path d="M8 3v4M16 3v4M3 10h18"/>',
+    pin: '<path d="M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/>',
+    club: '<path d="M12 3l8 3v6c0 4.500-3.400 7.700-8 9-4.600-1.300-8-4.500-8-9V6z"/>',
+    flag: '<path d="M5 21V4M5 5h13l-3 4 3 4H5"/>',
+    share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.600 10.500l6.800-4M8.600 13.500l6.800 4"/>',
+    idea: '<path d="M9 18h6M10 21h4M8.500 14.500A6 6 0 1 1 15.500 14.500c-.700.600-1 1.300-1 2.100h-5c0-.800-.300-1.500-1-2.100z"/>',
+    question: '<circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.600 2.200c-.700.400-1.100 1-1.100 1.800M12 17h.01"/>',
+    chart: '<path d="M4 20V11M10 20V4M16 20v-6M22 20H2"/>',
+  };
+  const rules = [[/kpi|target|goal/, 'target'], [/ticket/, 'ticket'], [/click/, 'click'], [/follower/, 'follower'], [/influencer/, 'star'],
+    [/eyeball|recogni|observ/, 'eye'], [/view/, 'video'], [/engage|impression/, 'heart'], [/attendee|respondent/, 'people'], [/reach/, 'reach'],
+    [/post/, 'post'], [/event/, 'event'], [/distance|countr/, 'pin'], [/club/, 'club'], [/campaign/, 'flag'], [/platform/, 'share'],
+    [/recall|underst/, 'idea'], [/unaware/, 'question']];
+  const icon = (label) => {
+    const text = String(label ?? '').toLowerCase();
+    const name = (rules.find(([words]) => words.test(text)) || [])[1] || 'chart';
+    return `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${shapes[name]}</svg>`;
+  };
+
   // Small Markdown: ## headings, "- " lists, **bold**, [links](url), ![images](url)
   const inline = (t) => esc(t)
     .replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (_, a, u) => `<img src="${url(u.replace(/&amp;/g, '&'))}" alt="${a}" loading="lazy">`)
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a href="${url(u.replace(/&amp;/g, '&'))}" target="_blank" rel="noopener">${a}</a>`)
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  // ![caption](address) or ![caption](address "50% 30%"), the last part choosing what stays visible when cropped.
+  const picture = /^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([\d.% ]+)")?\)$/;
+  const shot = ([, caption, address, focus]) => `<a href="${url(address)}" data-zoom><img src="${url(address)}" alt="${esc(caption)}" loading="lazy"${focus ? ` style="object-position:${esc(focus)}"` : ''}></a>`;
   const markdown = (text) => {
-    let html = '', inList = false;
-    const close = () => { if (inList) { html += '</ul>'; inList = false; } };
-    for (const raw of String(text ?? '').split(/\r?\n/)) {
-      const line = raw.trim();
+    let html = '', inList = false, inStats = false;
+    const close = () => {
+      if (inList) { html += '</ul>'; inList = false; }
+      if (inStats) { html += '</div>'; inStats = false; }
+    };
+    const lines = String(text ?? '').split(/\r?\n/).map((l) => l.trim());
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
       let m;
+      if (picture.test(line) && picture.test(lines[i + 1] ?? '')) {
+        close();
+        html += '<div class="shots">';
+        while (picture.test(lines[i] ?? '')) html += shot(lines[i++].match(picture));
+        html += '</div>';
+        i--;
+        continue;
+      }
+      // "= 102M | Reach" lines become a row of highlighted numbers.
+      if ((m = line.match(/^= ([^|]+)\|(.*)/))) {
+        if (!inStats) { close(); html += '<div class="mini">'; inStats = true; }
+        html += `<div>${icon(m[2])}<strong>${inline(m[1].trim())}</strong><span>${inline(m[2].trim())}</span></div>`;
+        continue;
+      }
       if ((m = line.match(/^[-*] (.*)/))) {
-        if (!inList) { html += '<ul>'; inList = true; }
+        if (!inList) { close(); html += '<ul>'; inList = true; }
         html += `<li>${inline(m[1])}</li>`;
         continue;
       }
@@ -79,10 +132,8 @@
     const match = list(x.sectionBackgrounds).find((b) => title && String(b.section ?? '').trim().toLowerCase() === title);
     // The "My role" section gets a highlighted box.
     const box = title === 'my role' ? ' role' : '';
-    // In "Featured campaigns", each "### " campaign gets its own frame.
-    const content = title === 'featured campaigns'
-      ? part.split(/^(?=### )/m).map((c) => c.startsWith('### ') ? `<div class="campaign">${markdown(c)}</div>` : markdown(c)).join('')
-      : markdown(part);
+    // Each "### " block (a campaign, a club) gets its own frame.
+    const content = part.split(/^(?=### )/m).map((c) => c.startsWith('### ') ? `<div class="campaign">${markdown(c)}</div>` : markdown(c)).join('');
     return band(match?.image, `<div class="reveal${box}">${content}</div>`, 'text', match?.focus);
   }).join('');
 
@@ -141,7 +192,7 @@
       return `<article class="wrap narrow article"><a class="reveal" href="portfolio.html">‹ Portfolio</a>
         ${band(x.headerBackground, `<header class="reveal"><span class="tag">${esc(x.category)}</span><h1>${esc(x.title)}</h1><p class="lead">${esc(x.summary)}</p><strong class="grad result">${esc(x.result)}</strong></header>`, 'top', x.headerFocus)}
         ${x.cover && !x.coverOnCardOnly ? `<img class="reveal" src="${url(x.cover)}" alt="">` : ''}
-        ${list(x.metrics).length ? band(x.metricsBackground, `<div class="metrics">${list(x.metrics).map((m) => `<div class="card reveal"><strong class="grad">${esc(m.value)}</strong><span>${esc(m.label)}</span></div>`).join('')}</div>`, 'numbers', x.metricsFocus) : ''}
+        ${list(x.metrics).length ? band(x.metricsBackground, `<div class="metrics">${list(x.metrics).map((m) => `<div class="card reveal">${icon(m.label)}<strong class="grad">${esc(m.value)}</strong><span>${esc(m.label)}</span></div>`).join('')}</div>`, 'numbers', x.metricsFocus) : ''}
         <div class="prose">${article(x)}</div>
         ${list(x.photos).length ? `<h2 class="reveal">Match photos</h2><div class="photos">${list(x.photos).filter((g) => g.image).map((g) => `<a class="reveal" href="${url(g.image)}" data-zoom><img src="${url(g.image)}" alt="${esc(g.caption)}" loading="lazy"></a>`).join('')}</div>${x.photoCredit ? `<p class="credit">${esc(x.photoCredit)}</p>` : ''}` : ''}
         ${list(x.gallery).length ? `<h2 class="reveal">Ad creatives</h2><div class="gallery">${list(x.gallery).filter((g) => g.image).map((g) => `<figure class="card reveal"><a href="${url(g.image)}" target="_blank" rel="noopener"><img src="${url(g.image)}" alt="${esc(g.caption)}" loading="lazy"></a><figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>` : ''}</article>`;

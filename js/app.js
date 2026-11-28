@@ -79,7 +79,11 @@
     const match = list(x.sectionBackgrounds).find((b) => title && String(b.section ?? '').trim().toLowerCase() === title);
     // The "My role" section gets a highlighted box.
     const box = title === 'my role' ? ' role' : '';
-    return band(match?.image, `<div class="reveal${box}">${markdown(part)}</div>`, 'text', match?.focus);
+    // In "Featured campaigns", each "### " campaign gets its own frame.
+    const content = title === 'featured campaigns'
+      ? part.split(/^(?=### )/m).map((c) => c.startsWith('### ') ? `<div class="campaign">${markdown(c)}</div>` : markdown(c)).join('')
+      : markdown(part);
+    return band(match?.image, `<div class="reveal${box}">${content}</div>`, 'text', match?.focus);
   }).join('');
 
   const card = (x) => `<a class="card project reveal" data-category="${esc(x.category)}" href="project.html?id=${encodeURIComponent(x.slug)}">
@@ -136,7 +140,7 @@
       document.title = `${x.title} — Portfolio`;
       return `<article class="wrap narrow article"><a class="reveal" href="portfolio.html">‹ Portfolio</a>
         ${band(x.headerBackground, `<header class="reveal"><span class="tag">${esc(x.category)}</span><h1>${esc(x.title)}</h1><p class="lead">${esc(x.summary)}</p><strong class="grad result">${esc(x.result)}</strong></header>`, 'top', x.headerFocus)}
-        ${x.cover ? `<img class="reveal" src="${url(x.cover)}" alt="">` : ''}
+        ${x.cover && !x.coverOnCardOnly ? `<img class="reveal" src="${url(x.cover)}" alt="">` : ''}
         ${list(x.metrics).length ? band(x.metricsBackground, `<div class="metrics">${list(x.metrics).map((m) => `<div class="card reveal"><strong class="grad">${esc(m.value)}</strong><span>${esc(m.label)}</span></div>`).join('')}</div>`, 'numbers', x.metricsFocus) : ''}
         <div class="prose">${article(x)}</div>
         ${list(x.photos).length ? `<h2 class="reveal">Match photos</h2><div class="photos">${list(x.photos).filter((g) => g.image).map((g) => `<a class="reveal" href="${url(g.image)}" data-zoom><img src="${url(g.image)}" alt="${esc(g.caption)}" loading="lazy"></a>`).join('')}</div>${x.photoCredit ? `<p class="credit">${esc(x.photoCredit)}</p>` : ''}` : ''}

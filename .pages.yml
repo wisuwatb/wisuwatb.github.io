@@ -45,6 +45,7 @@ content:
           - { name: summary, label: Short summary, type: text }
           - { name: result, label: Key result, type: string }
           - { name: cover, label: Cover image (optional), type: image }
+          - { name: coverOnCardOnly, label: "Show cover on the portfolio card only", type: boolean }
           - { name: published, label: Show on website, type: boolean }
           - { name: body, label: "Article (## heading, - list, **bold**)", type: text }
           - name: metrics

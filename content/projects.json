@@ -1,6 +1,46 @@
 {
   "projects": [
     {
+      "slug": "jleague-social-growth",
+      "title": "Growing J.League in Thailand and International Markets",
+      "category": "Marketing",
+      "summary": "I shaped content, campaigns and reporting to grow J.League's social audience across Thailand and international markets, 2022–2024.",
+      "result": "3.4B reach",
+      "cover": "assets/uploads/jleague-social-cover.jpg",
+      "published": true,
+      "metrics": [
+        {
+          "value": "3.4B",
+          "label": "Total reach, all platforms incl. ads"
+        },
+        {
+          "value": "1.6M",
+          "label": "Followers, up from 800K (all countries)"
+        },
+        {
+          "value": "665M",
+          "label": "Video views"
+        },
+        {
+          "value": "56M",
+          "label": "Engagements"
+        },
+        {
+          "value": "20+",
+          "label": "Campaigns"
+        },
+        {
+          "value": "5",
+          "label": "Social platforms"
+        }
+      ],
+      "body": "## Background\nTwo years of audience growth for J.League's social media in Thailand and international markets, from December 2022 to December 2024.\n\n- Platforms: Facebook, Instagram, TikTok, X, YouTube\n- Languages: Thai, English, Indonesian\n- Markets: Thailand and international, led by Indonesia, plus Vietnam, other Southeast Asian countries and Brazil\n\n## My role\nI worked in a team of about 8–10 people, deciding content ideas and formats based on past performance and research on comparable accounts.\n\n- **Analytics** Found which post types and formats performed best and briefed the content team\n- **Content direction** Decided ideas and formats, and stepped into production to put the insights into practice\n- **Strategy** Planned the promotion, target audiences and content direction for each market\n- **Campaigns** Delivered online, on-ground and out-of-home campaigns, more than 20 in total\n- **Paid ads** Ran ads and refined the audience for each match\n- **Performance** Owned the performance numbers against client targets\n- **Reporting** Presented monthly, annual and campaign reports to the client, visualized in Tableau\n\n## The challenge\n- **Insights not yet in practice:** at the start, the team did not always understand or follow the recommendations. I got involved in production directly and brought my own ideas\n- **Thai fans focused on Thai players:** to open them up to the league itself, we showed what makes J.League special, including Japanese culture and the way fans support their clubs\n\n## Strategy\n- **Audiences:** football enthusiasts, followers of rising young players, fans of Japanese culture and followers of Thai football\n- **Format:** short videos with a clear hook, voiceover and concise storytelling\n- **Localization:** in Thailand, stories about Thai players and content that feels distinctly Japanese drew the most interest and follows\n\n## Featured campaigns\n### J.League Watch Party (2023)\nOnline and on-ground. Events that brought fans together to watch matches and raised awareness of the league.\n\n- **What I did:** content, event organization and audience targeting\n- **Result:** 50–200 attendees per event depending on its size, with more people knowing and following the league\n\n### Next Generation J.League (2024)\nOn-ground, out-of-home and online. A campaign introducing the league's rising talents.\n\n- **What we did:** analyzed player statistics and potential to pick possible future superstars, then promoted them with billboards in Siam, Bangkok, and online\n\n### Key matches on YouTube\nOnline. Growing live-stream viewership for important matches.\n\n- **What I did:** analyzed which content drew interest, ran ads and matched the target audience to each match\n- **Result:** met the client's view targets, with some matches more than 80% above target\n\n## Lessons learned\n- **Priority matters:** posts published in the wrong order of importance got a weaker response\n- **Move on key moments:** when we spotted an important moment and published it right away, results often beat expectations",
+      "gallery": [],
+      "photos": [],
+      "photoCredit": "",
+      "coverOnCardOnly": true
+    },
+    {
       "slug": "jleague-world-challenge-2024",
       "title": "J.League World Challenge & International Series 2024",
       "category": "Marketing",
@@ -150,7 +190,7 @@
       "category": "Data Analytics",
       "summary": "I led survey design, fieldwork, analysis and reporting to measure how a football sponsorship in Thailand affected brand awareness, 2022–2026.",
       "result": "21% → 60% recognition",
-      "cover": "",
+      "cover": "assets/uploads/survey-cover.jpg",
       "published": true,
       "metrics": [
         {
@@ -204,7 +244,8 @@
           "image": "assets/uploads/graph-outcome.svg",
           "focus": "50% 50%"
         }
-      ]
+      ],
+      "coverOnCardOnly": true
     },
     {
       "slug": "football-club-growth",

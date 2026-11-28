@@ -298,24 +298,14 @@
       ]
     },
     {
-      "slug": "conversion-campaigns",
-      "title": "Data-Driven Ticket & Event Campaigns",
-      "category": "Marketing",
-      "summary": "Marketing and engagement campaigns built on market analytics.",
-      "result": "+30% conversion",
-      "cover": "",
-      "published": true,
-      "body": "## Overview\nCampaigns for sports ticket sales and official events, planned from market analytics.\n\n## What I did\n- Executed data-driven marketing and engagement campaigns\n- Reported sales and engagement metrics to clients\n- Turned the findings into demand forecasts and strategy improvements\n\n## Result\nConversion rates increased by **30%**, with faster user acquisition."
-    },
-    {
       "slug": "sea-market-research",
       "title": "Southeast Asia Market Research",
       "category": "Data Analytics",
       "summary": "Football market research in Thailand, Vietnam, Malaysia and Indonesia for a Japanese sportswear brand, combining desk research, surveys and visits to the pitches.",
       "result": "4 SEA markets",
-      "cover": "",
+      "cover": "assets/uploads/sea-cover.jpg",
       "published": true,
-      "body": "## Background\nA Japanese sportswear brand wanted to plan its football marketing in Southeast Asia: Thailand, Vietnam, Malaysia and Indonesia. I worked on this research in 2023 at Groundwork 10 (Thailand) Co., Ltd., in a team of 4–5 people.\n\n## The questions\n- How many people play football in each country, and how is that changing?\n- How large is the market for football footwear and clothing?\n- Which brands do players actually wear?\n- Where is the best opportunity for the brand?\n\n## My role\n- **Desk research:** studied other brands and football behaviour in each country\n- **Field research:** visited Indonesia, Vietnam and Malaysia to see the market first-hand\n- **Analysis:** worked on market estimates and trend forecasts\n\n## How we found the answers\n\n### Desk research\nWe gathered data from FIFA, football associations, the World Bank and Statista.\n\n### Several ways to estimate\nWe calculated the football population and market size with different methods and assumptions, compared the results, and forecast the trend for 2025 and 2027.\n\n### Online survey\nWe translated the questionnaire into local languages ourselves and asked local contacts to distribute it.\n\n### On the ground\nWe spent 3–4 days in each country, visiting top-level and local football pitches, shopping malls and sports shoe shops. On the pitches, we counted the footwear brands players were wearing.\n\n## The challenge\nPublished research and survey answers can differ from reality. Comparing several methods and seeing each market ourselves gave us a clearer picture. Thailand already had existing data, so our field visits focused on the other three countries.\n\n## What surprised us\nIn Indonesia, I first expected players to rely mostly on local brands. On the pitches, I found that international brands, including our client's, had a real presence too.\n\n## Our recommendation\nFocus on **Indonesia and Vietnam**. They had the two largest football populations of the four countries, both forecast to keep growing through 2027, which pointed to the greatest market opportunity.\n\n## How the work was used\nThe client used the findings to support its internal marketing planning.\n\n**Tools:** Google Sheets, Excel, Tableau",
+      "body": "## Background\nA Japanese sportswear brand wanted to plan its football marketing in Southeast Asia: Thailand, Vietnam, Malaysia and Indonesia. I worked on this research in 2023 at Groundwork 10 (Thailand) Co., Ltd., in a team of 4–5 people.\n\n## The questions\n- How many people play football in each country, and how is that changing?\n- How large is the market for football footwear and clothing?\n- Which brands do players actually wear?\n- Where is the best opportunity for the brand?\n\n## My role\n- **Desk research:** studied other brands and football behaviour in each country\n- **Field research:** visited Indonesia, Vietnam and Malaysia to see the market first-hand\n- **Analysis:** worked on market estimates and trend forecasts\n\n## How we found the answers\n\n### Desk research\nWe gathered data from FIFA, football associations, the World Bank and Statista.\n\n### Several ways to estimate\nWe calculated the football population and market size with different methods and assumptions, compared the results, and forecast the trend for 2025 and 2027.\n\n### Online survey\nWe translated the questionnaire into local languages ourselves and asked local contacts to distribute it.\n\n### On the ground\nWe spent 3–4 days in each country, visiting top-level and local football pitches, shopping malls and sports shoe shops. On the pitches, we counted the footwear brands players were wearing.\n\n## The challenge\nPublished research and survey answers can differ from reality. Comparing several methods and seeing each market ourselves gave us a clearer picture. Thailand already had existing data, so our field visits focused on the other three countries.\n\n## What surprised us\nIn Indonesia, I first expected players to rely mostly on local brands. On the pitches, I found that international brands, including our client's, had a real presence too.\n\n## Our recommendation\nFocus on **Indonesia and Vietnam**. They had the two largest football populations of the four countries, both forecast to keep growing through 2027, which pointed to the greatest market opportunity.\n\nTogether, they were forecast to hold about **7 in 10** of the football players across the four markets.\n\n![Forecast share of the four markets’ football population in 2027: Indonesia 51%, Vietnam 19%, Thailand 17%, Malaysia 12%](assets/uploads/sea-share-chart.svg)\n\n## How the work was used\nThe client used the findings to support its internal marketing planning.\n\n**Tools:** Google Sheets, Excel, Tableau",
       "metrics": [
         {
           "value": "4",
@@ -332,6 +322,26 @@
         {
           "value": "3",
           "label": "Countries visited for field research"
+        }
+      ],
+      "coverOnCardOnly": true,
+      "headerBackground": "assets/uploads/sea-bg-header.jpg",
+      "headerFocus": "50% 50%",
+      "sectionBackgrounds": [
+        {
+          "section": "Background",
+          "image": "assets/uploads/sea-bg-background.jpg",
+          "focus": "50% 55%"
+        },
+        {
+          "section": "How we found the answers",
+          "image": "assets/uploads/graph-design.svg",
+          "focus": "50% 50%"
+        },
+        {
+          "section": "The challenge",
+          "image": "assets/uploads/sea-bg-challenge.jpg",
+          "focus": "50% 55%"
         }
       ]
     }

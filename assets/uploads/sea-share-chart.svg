@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" width="1200" height="860" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="600" height="430" rx="24" fill="#0b1120"/>
+<text x="32" y="54" fill="#fff" font-size="29" font-weight="700">Where the players are</text>
+<text x="32" y="88" fill="#aab4c8" font-size="20">Share of the four markets’ football population</text>
+<text x="32" y="114" fill="#aab4c8" font-size="20">2027 forecast</text>
+<text x="32" y="172" fill="#fff" font-size="23" font-weight="700">Indonesia</text>
+<path d="M180 148h294a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6h-294z" fill="#3987e5"/>
+<text x="494" y="173" fill="#fff" font-size="26" font-weight="700">51%</text>
+<text x="32" y="238" fill="#fff" font-size="23" font-weight="700">Vietnam</text>
+<path d="M180 214h106a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6h-106z" fill="#3987e5"/>
+<text x="306" y="239" fill="#fff" font-size="26" font-weight="700">19%</text>
+<text x="32" y="304" fill="#aab4c8" font-size="23" font-weight="400">Thailand</text>
+<path d="M180 280h94a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6h-94z" fill="#56607a"/>
+<text x="294" y="305" fill="#aab4c8" font-size="26" font-weight="700">17%</text>
+<text x="32" y="370" fill="#aab4c8" font-size="23" font-weight="400">Malaysia</text>
+<path d="M180 346h65a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6h-65z" fill="#56607a"/>
+<text x="265" y="371" fill="#aab4c8" font-size="26" font-weight="700">12%</text>
+<text x="32" y="407" fill="#8a94a8" font-size="17">Total may not equal 100% because of rounding.</text></svg>

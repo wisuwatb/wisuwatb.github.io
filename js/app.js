@@ -156,7 +156,11 @@
           <p class="lead reveal">${esc(p.intro)}</p>
           <div class="actions reveal">${download(p)}<a class="btn" href="portfolio.html">View Portfolio</a></div>
         </section>
-        <section class="wrap stats">${list(p.stats).map((s) => `<div class="card reveal"><strong class="grad" data-count>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`).join('')}</section>
+        ${list(p.stats).length ? `<section class="wrap results"><h2 class="reveal">Results at a glance</h2><div class="stats">${list(p.stats).map((s) => {
+          const tag = s.project ? 'a' : 'div';
+          const link = s.project ? ` href="project.html?id=${encodeURIComponent(s.project)}"` : '';
+          return `<${tag} class="card reveal"${link}>${icon(s.label)}<strong class="grad" data-count>${esc(s.value)}</strong><b>${esc(s.label)}</b>${s.note ? `<span>${esc(s.note)}</span>` : ''}${s.project ? '<em>View project ›</em>' : ''}</${tag}>`;
+        }).join('')}</div></section>` : ''}
         <div class="marquee" aria-label="Skills and tools"><div>${row}<span class="dup" aria-hidden="true"></span>${row.replace(/<span>/g, '<span aria-hidden="true">')}</div></div>
         <section class="wrap narrow reveal"><h2>About me</h2><p class="big">${esc(p.about)}</p></section>
         <section class="wrap"><div class="title-row reveal"><h2>Selected work</h2><a href="portfolio.html">See all ›</a></div>
@@ -209,7 +213,7 @@
   // Count up the leading number of a stat, e.g. "1.2B+" or "70%+".
   const countUp = (el) => {
     const m = el.textContent.match(/^(\d+(?:\.\d+)?)(.*)$/);
-    if (!m) return;
+    if (!m || el.textContent.includes('→')) return;
     const end = Number(m[1]), decimals = (m[1].split('.')[1] || '').length, final = el.textContent;
     const start = performance.now();
     const step = (now) => {

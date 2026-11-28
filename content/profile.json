@@ -13,19 +13,27 @@
   "stats": [
     {
       "value": "3.4B",
-      "label": "International brand reach"
+      "label": "Reach for J.League",
+      "note": "Thai and international social channels, ads included · 2022–2024",
+      "project": "jleague-social-growth"
+    },
+    {
+      "value": "2×",
+      "label": "J.League followers doubled",
+      "note": "From 800K to 1.6M · 2022–2024",
+      "project": "jleague-social-growth"
     },
     {
       "value": "533%",
-      "label": "Ticket ad reach vs KPI"
+      "label": "Ticket ad reach vs KPI",
+      "note": "10.8M reach for matches in Japan · 2024",
+      "project": "jleague-world-challenge-2024"
     },
     {
-      "value": "70%+",
-      "label": "Less network downtime"
-    },
-    {
-      "value": "4.00",
-      "label": "M.S. GPA, Data Analytics"
+      "value": "21→60%",
+      "label": "Brand recognition",
+      "note": "Measured in a six-wave survey I led · 2022–2026",
+      "project": "sponsorship-brand-survey"
     }
   ]
 }

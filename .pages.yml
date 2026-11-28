@@ -27,6 +27,8 @@ content:
         fields:
           - { name: value, label: Number, type: string }
           - { name: label, label: Description, type: string }
+          - { name: note, label: Extra detail (optional), type: string }
+          - { name: project, label: "Link to a project: its short name (optional)", type: string }
 
   - name: projects
     label: Portfolio & Blog

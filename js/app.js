@@ -150,6 +150,7 @@
       const tools = list(r.skills).flatMap((s) => list(s.items));
       const row = tools.map((t) => `<span>${esc(t)}</span>`).join('');
       return `<section class="hero wrap">
+          ${p.openTo ? `<p class="open-to reveal"><span aria-hidden="true"></span>Open to ${esc(p.openTo)}</p>` : ''}
           <div class="photo reveal"><img src="${url(p.photo)}" alt="Portrait of ${esc(p.name)}"></div>
           <p class="eyebrow reveal">${esc(p.name)} · ${esc(p.role)}</p>
           <h1 class="grad reveal">${esc(p.headline)}</h1>

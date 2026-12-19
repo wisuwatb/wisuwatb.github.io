@@ -12,6 +12,7 @@ content:
       - { name: name, label: Full name, type: string }
       - { name: nickname, label: Nickname (menu logo), type: string }
       - { name: headline, label: Big headline, type: string }
+      - { name: openTo, label: Open to (target roles, shown above photo), type: string }
       - { name: role, label: Target role, type: string }
       - { name: intro, label: Short introduction, type: text }
       - { name: about, label: About me, type: text }

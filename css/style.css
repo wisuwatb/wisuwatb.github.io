@@ -116,9 +116,9 @@ nav li a:not(.btn):hover, nav li a[aria-current] { color: var(--text); text-deco
 .article .lead { margin-inline: 0; }
 .article .result { display: inline-block; font-size: 2.2rem; margin-top: 18px; }
 .article img { border-radius: 20px; margin: 24px 0; }
-.prose h2 { font-size: 1.6rem; margin: 40px 0 12px; }
-.prose h3 { margin: 28px 0 8px; }
-.prose p, .prose ul { margin-bottom: 14px; color: #c3cbdc; }
+.prose h2 { font-size: 1.6rem; margin: 28px 0 10px; }
+.prose h3 { margin: 20px 0 6px; }
+.prose p, .prose ul { margin-bottom: 10px; color: #c3cbdc; }
 .prose ul { padding-left: 22px; }
 
 .band.has-photo { position: relative; isolation: isolate; margin: 40px calc(50% - 50vw); padding: 120px calc(50vw - 50%); overflow: hidden; }
@@ -129,7 +129,7 @@ nav li a:not(.btn):hover, nav li a[aria-current] { color: var(--text); text-deco
 .band.has-photo .metrics span { color: #cfd6e6; }
 .band.has-photo.top { margin-block: 20px 32px; padding-block: 72px; }
 .band.top header { margin: 0; }
-.band.has-photo.text { margin-block: 32px; padding-block: 88px; }
+.band.has-photo.text { margin-block: 12px; padding-block: 48px; }
 .band.text h2:first-child { margin-top: 0; }
 .article .band.text .band-photo, .article .band.top .band-photo { opacity: .28; object-position: 50% 40%; }
 /* Chart artwork is mostly empty space, so it can sit a little brighter than photos. */
@@ -137,7 +137,9 @@ nav li a:not(.btn):hover, nav li a[aria-current] { color: var(--text); text-deco
 .article .band.text .band-photo[src*="graph-"], .article .band.top .band-photo[src*="graph-"] { opacity: .52; }
 .band.has-photo p, .band.has-photo li, .band.has-photo .lead { color: #e1e7f3; text-shadow: 0 1px 10px #000; }
 .band.has-photo.top { min-height: clamp(420px, 42vw, 640px); }
-.band.has-photo.top, .band.has-photo.text, .band.has-photo.numbers { display: flex; flex-direction: column; justify-content: center; min-height: clamp(420px, 50vw, 720px); }
+.band.has-photo.top, .band.has-photo.numbers { display: flex; flex-direction: column; justify-content: center; min-height: clamp(420px, 50vw, 720px); }
+.band.has-photo.numbers { min-height: 0; padding-block: 56px; }
+.band.has-photo.text { display: flex; flex-direction: column; justify-content: center; }
 .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 40%), 1fr)); gap: 14px; margin: 28px 0; }
 .metrics .card { padding: 20px; }
 .metrics strong { display: block; font-size: clamp(1.7rem, 4.5vw, 2.4rem); line-height: 1.25; }
@@ -233,8 +235,8 @@ main { min-height: 70vh; }
   .stats b { font-size: .9rem; }
   .stats span { font-size: .76rem; }
   .project { padding: 0; }
-  .band.has-photo.numbers { padding-block: 88px; }
-  .band.has-photo.text { padding-block: 64px; }
+  .band.has-photo.numbers { padding-block: 40px; }
+  .band.has-photo.text { padding-block: 32px; }
   .band.has-photo.top { padding-block: 52px; }
   .photos { grid-template-columns: repeat(2, 1fr); }
   .article > .metrics { gap: 10px; }

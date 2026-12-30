@@ -279,6 +279,6 @@ main { min-height: 70vh; }
 
 /* Photos stacked top to bottom behind the whole project page at a fixed size, joined edge to edge. The strip fades at its outer ends. */
 .article.has-flow { position: relative; isolation: isolate; }
-.flow { position: absolute; top: 0; height: 100%; left: 50%; translate: -50% 0; width: 100vw; z-index: -1; pointer-events: none; overflow: hidden; display: flex; flex-direction: column; gap: 64px; opacity: .42;
+.flow { position: absolute; top: 0; height: 100%; left: 50%; translate: -50% 0; width: 100vw; z-index: -1; pointer-events: none; overflow: hidden; display: flex; flex-direction: column; gap: 0; opacity: .42;
   -webkit-mask-image: linear-gradient(transparent, #000 6%, #000 92%, transparent); mask-image: linear-gradient(transparent, #000 6%, #000 92%, transparent); }
-.flow img { display: block; flex: none; width: 100%; height: clamp(320px, 42vw, 520px); object-fit: cover; object-position: 50% 18%; margin: 0; filter: saturate(.8); }
+.flow img { display: block; flex: none; width: 100%; height: auto; aspect-ratio: 1200 / 1496; object-fit: cover; margin: 0; filter: saturate(.8); }

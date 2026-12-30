@@ -153,7 +153,7 @@
           ${p.openTo ? `<p class="open-to reveal"><span aria-hidden="true"></span>Open to ${esc(p.openTo)}</p>` : ''}
           <div class="photo reveal"><img src="${url(p.photo)}" alt="Portrait of ${esc(p.name)}"></div>
           <p class="eyebrow reveal">${esc(p.name)} · ${esc(p.role)}</p>
-          <h1 class="grad reveal">${esc(p.headline)}</h1>
+          <h1 class="reveal">${esc(p.headline).replace(/(\S+)\.$/, '<mark>$1</mark>.')}</h1>
           <p class="lead reveal">${esc(p.intro)}</p>
           <div class="actions reveal">${download(p)}<a class="btn" href="portfolio.html">View Portfolio</a></div>
         </section>

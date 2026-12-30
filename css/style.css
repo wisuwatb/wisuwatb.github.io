@@ -253,3 +253,24 @@ main { min-height: 70vh; }
   .marquee span[aria-hidden] { display: none; }
 }
 @media print { .reveal { opacity: 1; translate: 0 0; } }
+
+/* Home hero: bold, left-aligned statement with the photo on the right (desktop). */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 56px; align-items: center; text-align: left; }
+.hero > * { grid-column: 1; }
+.hero .photo { grid-column: 2; grid-row: 1 / span 5; width: 300px; height: 300px; margin: 0; }
+.hero .open-to { justify-self: start; margin-bottom: 30px; text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; font-weight: 700; }
+.hero .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .82rem; font-weight: 700; margin-bottom: 18px; }
+.hero h1 { text-transform: uppercase; font-size: clamp(3rem, 7.4vw, 6.6rem); font-weight: 900; line-height: .95; letter-spacing: -.045em; color: var(--text); }
+.hero h1 mark { background: var(--blue); color: #fff; padding: 0 .14em; margin-left: -.04em; border-radius: 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hero .lead { margin: 26px 0 0; max-width: 560px; margin-inline: 0; }
+.hero .actions { justify-content: flex-start; margin-top: 38px; }
+.hero .actions .btn { padding: 15px 32px; text-transform: uppercase; letter-spacing: .06em; font-size: .9rem; font-weight: 700; }
+.hero::after { left: 78%; }
+@media (max-width: 760px) {
+  .hero { display: block; text-align: center; }
+  .hero .photo { width: 188px; height: 188px; margin: 0 auto 30px; }
+  .hero .open-to { display: inline-flex; margin-inline: auto; }
+  .hero h1 { font-size: clamp(2.5rem, 12vw, 3.6rem); }
+  .hero .lead { margin-inline: auto; }
+  .hero .actions { justify-content: center; }
+}

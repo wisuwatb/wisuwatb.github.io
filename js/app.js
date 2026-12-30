@@ -200,7 +200,7 @@
         ${x.cover && !x.coverOnCardOnly ? `<img class="reveal" src="${url(x.cover)}" alt="">` : ''}
         ${list(x.metrics).length ? band(x.metricsBackground, `<div class="metrics">${list(x.metrics).map((m) => `<div class="card reveal">${icon(m.label)}<strong class="grad">${esc(m.value)}</strong><span>${esc(m.label)}</span></div>`).join('')}</div>`, 'numbers', x.metricsFocus) : ''}
         <div class="prose">${article(x)}</div>
-        ${list(x.photos).length ? `<h2 class="reveal">Match photos</h2><div class="photos">${list(x.photos).filter((g) => g.image).map((g) => `<a class="reveal" href="${url(g.image)}" data-zoom><img src="${url(g.image)}" alt="${esc(g.caption)}" loading="lazy"></a>`).join('')}</div>${x.photoCredit ? `<p class="credit">${esc(x.photoCredit)}</p>` : ''}` : ''}
+        ${list(x.photos).length ? `<h2 class="reveal">${esc(x.photosTitle || 'Match photos')}</h2><div class="photos">${list(x.photos).filter((g) => g.image).map((g) => `<a class="reveal" href="${url(g.image)}" data-zoom><img src="${url(g.image)}" alt="${esc(g.caption)}" loading="lazy"></a>`).join('')}</div>${x.photoCredit ? `<p class="credit">${esc(x.photoCredit)}</p>` : ''}` : ''}
         ${list(x.gallery).length ? `<h2 class="reveal">Ad creatives</h2><div class="gallery">${list(x.gallery).filter((g) => g.image).map((g) => `<figure class="card reveal"><a href="${url(g.image)}" target="_blank" rel="noopener"><img src="${url(g.image)}" alt="${esc(g.caption)}" loading="lazy"></a><figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>` : ''}</article>`;
     },
     async contact(p) {

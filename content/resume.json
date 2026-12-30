@@ -36,7 +36,7 @@
   ],
   "skills": [
     { "group": "Core Competencies", "items": ["Data Analytics", "Market Research", "Consumer Behavior Analysis", "Sales Forecasting", "Demand Planning", "Performance Tracking"] },
-    { "group": "Data Analytics Tools", "items": ["Excel (Pivot Table, Power Query, Formulas)", "Power BI", "SQL", "Tableau"] },
+    { "group": "Data Analytics Tools", "items": ["Excel (Pivot Table, Power Query, Formulas)", "Power BI (dashboards)", "SQL (basic)", "Tableau (dashboards)"] },
     { "group": "AI & Creative Tools", "items": ["ChatGPT", "Gemini", "Claude AI", "Inventory / Order Management Workflows"] }
   ],
   "languages": [

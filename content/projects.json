@@ -283,7 +283,8 @@
           "category": "Marketing",
           "summary": "Measured a brand event with a fashion show and a jersey customization workshop, from social reach to customer behavior and satisfaction.",
           "result": "8M social reach",
-          "cover": "",
+          "cover": "assets/uploads/event-01.jpg",
+      "coverOnCardOnly": true,
           "published": true,
           "metrics": [
                 {

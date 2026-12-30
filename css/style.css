@@ -282,3 +282,9 @@ main { min-height: 70vh; }
 .flow { position: absolute; top: 0; height: 100%; left: 50%; translate: -50% 0; width: 100vw; z-index: -1; pointer-events: none; overflow: hidden; display: flex; flex-direction: column; gap: 0; opacity: .22;
   -webkit-mask-image: linear-gradient(transparent, #000 6%, #000 92%, transparent); mask-image: linear-gradient(transparent, #000 6%, #000 92%, transparent); }
 .flow img { display: block; flex: none; width: 100%; height: auto; aspect-ratio: 1200 / 1496; object-fit: cover; margin: 0; filter: saturate(.8); }
+
+/* Bolder, poster-like type and buttons across the site, closer to the reference sites. */
+h2 { text-transform: uppercase; font-weight: 900; letter-spacing: -.03em; line-height: 1.02; }
+.btn { text-transform: uppercase; letter-spacing: .06em; font-size: .85rem; font-weight: 700; }
+.brand { font-weight: 900; letter-spacing: -.02em; text-transform: uppercase; }
+.card h3 { text-transform: uppercase; letter-spacing: -.01em; font-weight: 800; }

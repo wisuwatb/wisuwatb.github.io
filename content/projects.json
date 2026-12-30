@@ -105,53 +105,8 @@
           "caption": "Kyoto v Stuttgart"
         }
       ],
-      "photos": [
-        {
-          "image": "assets/uploads/jwc-photo-01.jpg",
-          "caption": "Vissel Kobe v Tottenham Hotspur: match trophy"
-        },
-        {
-          "image": "assets/uploads/jwc-photo-06.jpg",
-          "caption": "Vissel Kobe v Tottenham Hotspur: ball in play"
-        },
-        {
-          "image": "assets/uploads/jwc-photo-02.jpg",
-          "caption": "Vissel Kobe v Tottenham Hotspur: Tottenham player"
-        },
-        {
-          "image": "assets/uploads/jwc-photo-05.jpg",
-          "caption": "Vissel Kobe v Tottenham Hotspur: defensive wall"
-        },
-        {
-          "image": "assets/uploads/jwc-photo-07.jpg",
-          "caption": "Vissel Kobe v Tottenham Hotspur: Kobe players"
-        },
-        {
-          "image": "assets/uploads/jwc-photo-10.jpg",
-          "caption": "Kyoto Sanga v VfB Stuttgart: team photo"
-        },
-        {
-          "image": "assets/uploads/jwc-photo-08.jpg",
-          "caption": "Kyoto Sanga v VfB Stuttgart: both squads and officials"
-        },
-        {
-          "image": "assets/uploads/jwc-photo-09.jpg",
-          "caption": "Kyoto Sanga v VfB Stuttgart: Kyoto celebration"
-        },
-        {
-          "image": "assets/uploads/jwc-photo-03.jpg",
-          "caption": "Kyoto Sanga v VfB Stuttgart: off-the-ball battle"
-        },
-        {
-          "image": "assets/uploads/jwc-photo-04.jpg",
-          "caption": "Kyoto Sanga v VfB Stuttgart: one on one"
-        },
-        {
-          "image": "assets/uploads/jwc-photo-11.jpg",
-          "caption": "Kyoto Sanga v VfB Stuttgart: Stuttgart in action"
-        }
-      ],
-      "photoCredit": "Photos © J.LEAGUE",
+      "photos": [],
+      "photoCredit": "",
       "bodyPhotos": [
         "assets/uploads/jwc-photo-02.jpg",
         "assets/uploads/jwc-photo-03.jpg",

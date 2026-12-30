@@ -314,7 +314,17 @@
           ],
           "body": "## Background\nA brand event for a sportswear brand, with a fashion show and a workshop where fans could customize jerseys with heat-transfer printing and alterations.\n\n## My role\nI helped plan the event and placed orders for some of the supplies.\n\n## What the event delivered\n- About 8,000 estimated people at the fashion show, including invited guests, passersby and return visitors\n- Around 500 customized jerseys, with 98% of workshop customers satisfied with the personalization\n- Strong organic buzz: most of the reach came from people sharing and posting on their own\n\n## What customers did\n- Customers were willing to wait one to two days for premium alterations\n- 90% added numbers to their jerseys. Thai numerals and country names in Thai were the most popular\n- Hologram, gold, navy and glow-in-the-dark were the most chosen colors\n\n## What I recommended\n- Show more sample jerseys and flex options in the retail and display areas, so customers can decide before they reach the workshop\n- Move the busiest part of the workshop (design finalization and heat transfer) to a smoother flow, so the peak does not slow the whole event",
           "gallery": [],
-          "photos": [
+          "bodyPhotos": [
+        {"image": "assets/uploads/event-01.jpg", "width": 1400, "height": 1400},
+        {"image": "assets/uploads/event-02.jpg", "width": 1050, "height": 1400},
+        {"image": "assets/uploads/event-03.jpg", "width": 1400, "height": 933},
+        {"image": "assets/uploads/event-04.jpg", "width": 1400, "height": 933},
+        {"image": "assets/uploads/event-05.jpg", "width": 1050, "height": 1400},
+        {"image": "assets/uploads/event-06.jpg", "width": 1400, "height": 933},
+        {"image": "assets/uploads/event-07.jpg", "width": 1400, "height": 933},
+        {"image": "assets/uploads/event-08.jpg", "width": 933, "height": 1400}
+      ],
+      "photos": [
         {"image": "assets/uploads/event-01.jpg", "caption": "Event photo 1"},
         {"image": "assets/uploads/event-02.jpg", "caption": "Event photo 2"},
         {"image": "assets/uploads/event-03.jpg", "caption": "Event photo 3"},

@@ -194,7 +194,7 @@
       const x = visible(await load('projects')).find((i) => i.slug === id);
       if (!x) return head('Project not found', '<a href="portfolio.html">Back to Portfolio</a>');
       document.title = `${x.title} — Portfolio`;
-      const flow = list(x.bodyPhotos).length ? `<div class="flow" aria-hidden="true">${list(x.bodyPhotos).map((src) => `<img src="${url(src)}" alt="" loading="lazy">`).join('')}</div>` : '';
+      const flow = list(x.bodyPhotos).length ? `<div class="flow" aria-hidden="true">${list(x.bodyPhotos).map((p) => { const src = typeof p === 'string' ? p : p.image, w = p.width || 1200, h = p.height || 1496; return `<img src="${url(src)}" alt="" loading="lazy" style="aspect-ratio:${w} / ${h}">`; }).join('')}</div>` : '';
       return `<article class="wrap narrow article${flow ? ' has-flow' : ''}">${flow}<a class="reveal" href="portfolio.html">‹ Portfolio</a>
         ${band(x.headerBackground, `<header class="reveal"><span class="tag">${esc(x.category)}</span><h1>${esc(x.title)}</h1><p class="lead">${esc(x.summary)}</p><strong class="grad result">${esc(x.result)}</strong></header>`, 'top', x.headerFocus)}
         ${x.cover && !x.coverOnCardOnly ? `<img class="reveal" src="${url(x.cover)}" alt="">` : ''}

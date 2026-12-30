@@ -152,12 +152,14 @@
         }
       ],
       "photoCredit": "Photos © J.LEAGUE",
-      "metricsBackground": "assets/uploads/jwc-photo-05.jpg",
-      "headerBackground": "assets/uploads/jwc-photo-07.jpg",
-      "bodyBackground": "assets/uploads/jwc-photo-04.jpg",
-      "bodyFocus": "50% 40%",
-      "headerFocus": "50% 46%",
-      "metricsFocus": "50% 56%"
+      "bodyPhotos": [
+        "assets/uploads/jwc-photo-02.jpg",
+        "assets/uploads/jwc-photo-03.jpg",
+        "assets/uploads/jwc-photo-04.jpg",
+        "assets/uploads/jwc-photo-06.jpg",
+        "assets/uploads/jwc-photo-08.jpg",
+        "assets/uploads/jwc-photo-09.jpg"
+      ]
     },
     {
       "slug": "sponsorship-brand-survey",

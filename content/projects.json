@@ -154,33 +154,8 @@
       "photoCredit": "Photos © J.LEAGUE",
       "metricsBackground": "assets/uploads/jwc-photo-05.jpg",
       "headerBackground": "assets/uploads/jwc-photo-07.jpg",
-      "sectionBackgrounds": [
-        {
-          "section": "Key decisions",
-          "image": "assets/uploads/jwc-photo-06.jpg",
-          "focus": "62% 40%"
-        },
-        {
-          "section": "Performance by match",
-          "image": "assets/uploads/jwc-photo-10.jpg",
-          "focus": "50% 50%"
-        },
-        {
-          "section": "Deep dive: Meta Ads for Kobe v Tottenham",
-          "image": "assets/uploads/jwc-photo-02.jpg",
-          "focus": "50% 27%"
-        },
-        {
-          "section": "Next time",
-          "image": "assets/uploads/jwc-bg-11.jpg",
-          "focus": "31% 17%"
-        },
-        {
-          "section": "Outcome",
-          "image": "assets/uploads/jwc-bg-08.jpg",
-          "focus": "50% 47%"
-        }
-      ],
+      "bodyBackground": "assets/uploads/jwc-photo-04.jpg",
+      "bodyFocus": "50% 40%",
       "headerFocus": "50% 46%",
       "metricsFocus": "50% 56%"
     },

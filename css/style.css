@@ -276,3 +276,6 @@ main { min-height: 70vh; }
   .hero .lead { margin-inline: auto; }
   .hero .actions { justify-content: center; }
 }
+
+/* One long photo behind a whole project body: full width, at a fixed height at the top, not stretched over the full body. */
+.article .band.body .band-photo { inset: auto; top: 0; left: 0; width: 100%; height: clamp(360px, 50vw, 620px); object-fit: cover; opacity: .5; }
